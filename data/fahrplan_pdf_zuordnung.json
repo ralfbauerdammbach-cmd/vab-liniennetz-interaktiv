@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:12:37+00:00",
+  "generated_at": "2026-12-05T10:42:41+00:00",
   "source": "https://www.vab-info.de/downloads",
   "lines": {
     "1": [
@@ -686,6 +686,20 @@
         "title": "Linie 99 0.06 MB Amorbach - Schneeberg - Hambrunn - Zittenfelden Stand 14.12.25 Bus Linie 99 0.06 MB PDF Amorbach - Schneeberg - Hambrunn - Zittenfelden Stand 14.12.25",
         "valid_from": "2025-12-14",
         "url": "https://www.vab-info.de/downloads/99_141225_0ebbd0c3c2.pdf"
+      }
+    ],
+    "566": [
+      {
+        "type": "Umleitungsfahrplan",
+        "title": "Linie 566 0.30 MB Dettingen-Kahl-Großkrotzenburg-Hanau Gültig 07.12.26 – 13.12.26 Bus Linie 566 0.30 MB PDF Dettingen-Kahl-Großkrotzenburg-Hanau Gültig 07.12.26 – 13.12.26",
+        "valid_from": "",
+        "url": "https://www.vab-info.de/downloads/566_RMV_Baustellenfahrplan_566_ab_07_12_26_bis_12_12_26_0f22222f8f.pdf"
+      },
+      {
+        "type": "Umleitungsfahrplan",
+        "title": "Linie 566 0.30 MB Dettingen-Kahl-Großkrotzenburg-Hanau Gültig 13.12.26 – 18.12.26 Bus Linie 566 0.30 MB PDF Dettingen-Kahl-Großkrotzenburg-Hanau Gültig 13.12.26 – 18.12.26",
+        "valid_from": "",
+        "url": "https://www.vab-info.de/downloads/566_RMV_Baustellenfahrplan_566_ab_13_12_26_bis_17_12_26_neu_d020d98744.pdf"
       }
     ],
     "640": [
