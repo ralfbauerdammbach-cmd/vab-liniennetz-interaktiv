@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:34:18+00:00",
+  "generated_at": "2026-12-08T13:13:45+00:00",
   "source": "https://www.vab-info.de/downloads",
   "lines": {
     "1": [
@@ -319,25 +319,43 @@
     "40": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 40 0.05 MB Aschaffenburg - Haibach - Mespelbrunn - Heimbuchenthal - Dammbach Stand 14.12.25 Bus Linie 40 0.05 MB PDF Aschaffenburg - Haibach - Mespelbrunn - Heimbuchenthal - Dammbach Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 40 0.05 MB Aschaffenburg - Haibach - Mespelbrunn - Heimbuchenthal - Dammbach Gültig 14.12.25 – 12.12.26 Bus Linie 40 0.05 MB PDF Aschaffenburg - Haibach - Mespelbrunn - Heimbuchenthal - Dammbach Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/40_141225_319ca8d4e0.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 40 1.27 MB Aschaffenburg - Haibach - Mespelbrunn - Heimbuchenthal - Dammbach Stand 13.12.26 Bus Linie 40 1.27 MB PDF Aschaffenburg - Haibach - Mespelbrunn - Heimbuchenthal - Dammbach Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/40_13_12_2026_07945f7d00.pdf"
       }
     ],
     "41": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 41 0.03 MB Aschaffenburg - Bessenbach - Hösbach-Bhf Stand 14.12.25 Bus Linie 41 0.03 MB PDF Aschaffenburg - Bessenbach - Hösbach-Bhf Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 41 0.03 MB Aschaffenburg - Staßbessenbach - Keilberg - Hösbach Gültig 14.12.25 – 12.12.26 Bus Linie 41 0.03 MB PDF Aschaffenburg - Staßbessenbach - Keilberg - Hösbach Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/41_141225_899620f402.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 41 1.19 MB Aschaffenburg - Staßbessenbach - Keilberg - Hösbach Stand 13.12.26 Bus Linie 41 1.19 MB PDF Aschaffenburg - Staßbessenbach - Keilberg - Hösbach Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/41_13_12_2026_6f0ddc1d7e.pdf"
       }
     ],
     "42": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 42 0.04 MB Aschaffenburg - Hösbach - Hösbach Bhf - Waldaschaff - Rothenbuch Stand 27.06.26 Bus Linie 42 0.04 MB PDF Aschaffenburg - Hösbach - Hösbach Bhf - Waldaschaff - Rothenbuch Stand 27.06.26",
-        "valid_from": "2026-06-27",
+        "title": "Linie 42 0.04 MB Aschaffenburg - Hösbach - Hösbach Bhf - Waldaschaff - Rothenbuch Gültig 27.06.26 – 12.12.26 Bus Linie 42 0.04 MB PDF Aschaffenburg - Hösbach - Hösbach Bhf - Waldaschaff - Rothenbuch Gültig 27.06.26 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/42_141225_eb68efe4ec.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 42 0.63 MB Aschaffenburg - Hösbach - Hösbach Bhf - Waldaschaff - Rothenbuch Stand 13.12.26 Bus Linie 42 0.63 MB PDF Aschaffenburg - Hösbach - Hösbach Bhf - Waldaschaff - Rothenbuch Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/42_13_12_2026_bc6ed323e8.pdf"
       }
     ],
     "43": [
@@ -351,17 +369,29 @@
     "44": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 44 0.59 MB Aschaffenburg - Goldbach - Hösbach - Laufach - Hain Stand 27.06.26 Bus Linie 44 0.59 MB PDF Aschaffenburg - Goldbach - Hösbach - Laufach - Hain Stand 27.06.26",
-        "valid_from": "2026-06-27",
+        "title": "Linie 44 0.59 MB Aschaffenburg - Goldbach - Hösbach - Laufach - Hain Gültig 27.06.26 – 12.12.26 Bus Linie 44 0.59 MB PDF Aschaffenburg - Goldbach - Hösbach - Laufach - Hain Gültig 27.06.26 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/44_270626_596c82f50e.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 44 1.29 MB Aschaffenburg - Goldbach - Hösbach - Laufach - Hain Stand 13.12.26 Bus Linie 44 1.29 MB PDF Aschaffenburg - Goldbach - Hösbach - Laufach - Hain Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/44_13_12_2026_9ddb1dac24.pdf"
       }
     ],
     "45": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 45 0.70 MB Aschaffenburg - Hösbach - Sailauf - Eichenberg Stand 27.06.26 Bus Linie 45 0.70 MB PDF Aschaffenburg - Hösbach - Sailauf - Eichenberg Stand 27.06.26",
-        "valid_from": "2026-06-27",
+        "title": "Linie 45 0.70 MB Aschaffenburg - Hösbach - Sailauf - Eichenberg Gültig 27.06.26 – 12.12.26 Bus Linie 45 0.70 MB PDF Aschaffenburg - Hösbach - Sailauf - Eichenberg Gültig 27.06.26 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/45_270626_c1483b92a6.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 45 1.55 MB Aschaffenburg - Hösbach - Sailauf - Eichenberg Stand 13.12.26 Bus Linie 45 1.55 MB PDF Aschaffenburg - Hösbach - Sailauf - Eichenberg Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/45_13_12_2026_4638eec087.pdf"
       }
     ],
     "47": [
@@ -375,9 +405,15 @@
     "50": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 50 0.05 MB Aschaffenburg - Mainaschaff - Kleinostheim - Karlstein - Kahl Stand 14.12.25 Bus Linie 50 0.05 MB PDF Aschaffenburg - Mainaschaff - Kleinostheim - Karlstein - Kahl Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 50 0.05 MB Kahl-Karlstein-Kleinostheim-Aschaffenburg Gültig 14.12.25 – 12.12.26 Bus Linie 50 0.05 MB PDF Kahl-Karlstein-Kleinostheim-Aschaffenburg Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/50_141225_56f9c370f5.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 50 0.96 MB Kahl-Karlstein-Kleinostheim-Aschaffenburg Stand 13.12.26 Bus Linie 50 0.96 MB PDF Kahl-Karlstein-Kleinostheim-Aschaffenburg Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/50_13_12_2026_aa8484373e.pdf"
       }
     ],
     "52": [
@@ -391,17 +427,29 @@
     "53": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 53 0.75 MB Aschaffenburg - Großostheim - Ringheim - Schaafheim - Babenhausen Stand 14.12.25 Bus Linie 53 0.75 MB PDF Aschaffenburg - Großostheim - Ringheim - Schaafheim - Babenhausen Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 53 0.75 MB Aschaffenburg - Großostheim - Ringheim - Schaafheim - Babenhausen Gültig 14.12.25 – 12.12.26 Bus Linie 53 0.75 MB PDF Aschaffenburg - Großostheim - Ringheim - Schaafheim - Babenhausen Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/53_141225_3c2b0da89f.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 53 0.79 MB Aschaffenburg - Großostheim - Ringheim - Schaafheim - Babenhausen Stand 13.12.26 Bus Linie 53 0.79 MB PDF Aschaffenburg - Großostheim - Ringheim - Schaafheim - Babenhausen Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/53_13_12_2026_5f4f82faed.pdf"
       }
     ],
     "54": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 54 1.04 MB Aschaffenburg - Großostheim - Pflaumheim - Schaafheim - Babenhausen Stand 14.12.25 Bus Linie 54 1.04 MB PDF Aschaffenburg - Großostheim - Pflaumheim - Schaafheim - Babenhausen Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 54 1.04 MB Aschaffenburg - Großostheim - Pflaumheim - Schaafheim - Babenhausen Gültig 14.12.25 – 12.12.26 Bus Linie 54 1.04 MB PDF Aschaffenburg - Großostheim - Pflaumheim - Schaafheim - Babenhausen Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/54_100826_cec429e957.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 54 1.07 MB Aschaffenburg - Großostheim - Pflaumheim - Schaafheim - Babenhausen Stand 13.12.26 Bus Linie 54 1.07 MB PDF Aschaffenburg - Großostheim - Pflaumheim - Schaafheim - Babenhausen Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/54_13_12_2026_81843e36d2.pdf"
       }
     ],
     "55": [
@@ -455,9 +503,15 @@
     "63": [
       {
         "type": "Umleitungsfahrplan",
-        "title": "Linie 63 0.40 MB Aschaffenburg - Gailbach - Soden - Sulzbach - Dornau - Kleinwallstadt Stand 23.03.26 Bus Linie 63 0.40 MB PDF Aschaffenburg - Gailbach - Soden - Sulzbach - Dornau - Kleinwallstadt Stand 23.03.26",
-        "valid_from": "2026-03-23",
+        "title": "Linie 63 0.40 MB Aschaffenburg - Gailbach - Soden - Sulzbach - Dornau - Kleinwallstadt Gültig 23.03.26 – 12.12.26 Bus Linie 63 0.40 MB PDF Aschaffenburg - Gailbach - Soden - Sulzbach - Dornau - Kleinwallstadt Gültig 23.03.26 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/63_baustelle_230326_aeddf0d2f6.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 63 0.67 MB Aschaffenburg - Gailbach - Soden - Sulzbach - Dornau - Kleinwallstadt Stand 13.12.26 Bus Linie 63 0.67 MB PDF Aschaffenburg - Gailbach - Soden - Sulzbach - Dornau - Kleinwallstadt Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/63_13_12_2026_0642dce860.pdf"
       }
     ],
     "64": [
@@ -485,9 +539,15 @@
     "67": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 67 0.03 MB Haingrund - Wörth - Klingenberg Stand 14.12.25 Bus Linie 67 0.03 MB PDF Haingrund - Wörth - Klingenberg Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 67 0.03 MB Obernburg-Klingenberg-Wörth-Seckmauern Gültig 14.12.25 – 12.12.26 Bus Linie 67 0.03 MB PDF Obernburg-Klingenberg-Wörth-Seckmauern Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/67_141225_18bb0754a2.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 67 0.24 MB Obernburg-Klingenberg-Wörth-Seckmauern Stand 13.12.26 Bus Linie 67 0.24 MB PDF Obernburg-Klingenberg-Wörth-Seckmauern Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/67_13_12_2026_4c03bc98ce.pdf"
       }
     ],
     "68": [
@@ -509,41 +569,71 @@
     "71": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 71 0.02 MB Schulverband Kleinwallstadt Stand 14.12.25 Bus Linie 71 0.02 MB PDF Schulverband Kleinwallstadt Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 71 0.02 MB Schulverband Kleinwallstadt Gültig 14.12.25 – 12.12.26 Bus Linie 71 0.02 MB PDF Schulverband Kleinwallstadt Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/71_141225_ea5bf0f6ff.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 71 0.14 MB Schulverband Kleinwallstadt Stand 13.12.26 Bus Linie 71 0.14 MB PDF Schulverband Kleinwallstadt Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/71_13_12_2026_7e8da906b9.pdf"
       }
     ],
     "73": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 73 0.02 MB Roßbach - Volkersbrunn Stand 14.12.25 Bus Linie 73 0.02 MB PDF Roßbach - Volkersbrunn Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 73 0.02 MB Roßbach - Volkersbrunn Gültig 14.12.25 – 12.12.26 Bus Linie 73 0.02 MB PDF Roßbach - Volkersbrunn Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/73_141225_b88faf280c.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 73 0.12 MB Roßbach - Volkersbrunn Stand 13.12.26 Bus Linie 73 0.12 MB PDF Roßbach - Volkersbrunn Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/73_13_12_2026_2b8f776abe.pdf"
       }
     ],
     "74": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 74 0.02 MB Schulverband Mönchberg-Eschau Stand 14.12.25 Bus Linie 74 0.02 MB PDF Schulverband Mönchberg-Eschau Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 74 0.02 MB Schulverband Eschau-Mönchberg Gültig 14.12.25 – 12.12.26 Bus Linie 74 0.02 MB PDF Schulverband Eschau-Mönchberg Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/74_141225_1ef800c8b3.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 74 0.07 MB Schulverband Eschau-Mönchberg Stand 13.12.26 Bus Linie 74 0.07 MB PDF Schulverband Eschau-Mönchberg Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/74_13_12_2026_d86bef36e4.pdf"
       }
     ],
     "76": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 76 0.02 MB Schulverband Klingenberg Stand 14.12.25 Bus Linie 76 0.02 MB PDF Schulverband Klingenberg Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 76 0.02 MB Schulverband Klingenberg Gültig 14.12.25 – 12.12.26 Bus Linie 76 0.02 MB PDF Schulverband Klingenberg Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/76_141225_ad05c9893a.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 76 0.07 MB Schulverband Klingenberg Stand 13.12.26 Bus Linie 76 0.07 MB PDF Schulverband Klingenberg Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/76_13_12_2026_7fe24d23ef.pdf"
       }
     ],
     "78": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 78 0.02 MB Schulverband Obernburg Stand 14.12.25 Bus Linie 78 0.02 MB PDF Schulverband Obernburg Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 78 0.02 MB Schulverband Obernburg Gültig 14.12.25 – 12.12.26 Bus Linie 78 0.02 MB PDF Schulverband Obernburg Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/78_beide_2026_3d6e1bd1c2.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 78 0.08 MB Schulverband Obernburg Stand 13.12.26 Bus Linie 78 0.08 MB PDF Schulverband Obernburg Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/78_13_12_2026_04ea3f0f40.pdf"
       }
     ],
     "80": [
@@ -805,25 +895,43 @@
     "BG1": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie BG 1 0.52 MB Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Stand 14.12.25 Bus Linie BG 1 0.52 MB PDF Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie BG 1 0.52 MB Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Gültig 14.12.25 – 12.12.26 Bus Linie BG 1 0.52 MB PDF Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/BG_1_130726_38a6ab65c7.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie BG 1 0.53 MB Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Stand 13.12.26 Bus Linie BG 1 0.53 MB PDF Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/BG_1_13_12_2026_8937ec9f02.pdf"
       }
     ],
     "BG2": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie BG 1 0.52 MB Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Stand 14.12.25 Bus Linie BG 1 0.52 MB PDF Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie BG 1 0.52 MB Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Gültig 14.12.25 – 12.12.26 Bus Linie BG 1 0.52 MB PDF Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/BG_1_130726_38a6ab65c7.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie BG 1 0.53 MB Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Stand 13.12.26 Bus Linie BG 1 0.53 MB PDF Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/BG_1_13_12_2026_8937ec9f02.pdf"
       }
     ],
     "BG3": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie BG 1 0.52 MB Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Stand 14.12.25 Bus Linie BG 1 0.52 MB PDF Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie BG 1 0.52 MB Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Gültig 14.12.25 – 12.12.26 Bus Linie BG 1 0.52 MB PDF Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/BG_1_130726_38a6ab65c7.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie BG 1 0.53 MB Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Stand 13.12.26 Bus Linie BG 1 0.53 MB PDF Kleinwallstadt-Niedernberg-Großostheim-Schaafheim-Babenhausen-Rodgau-Dudenhofen Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/BG_1_13_12_2026_8937ec9f02.pdf"
       }
     ]
   }
