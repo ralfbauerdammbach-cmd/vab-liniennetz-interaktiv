@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:53:28+00:00",
+  "generated_at": "2026-12-10T16:53:03+00:00",
   "source": "https://www.vab-info.de/downloads",
   "lines": {
     "1": [
@@ -19,8 +19,8 @@
     "2": [
       {
         "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 2 0.25 MB Aschaffenburg ROB - Strietwald Gültig ab 09.11.26 Bus Linie 2 0.25 MB PDF Aschaffenburg ROB - Strietwald Gültig ab 09.11.26",
-        "valid_from": "2026-11-09",
+        "title": "Umleitungsfahrplan Linie 2 0.25 MB Aschaffenburg ROB - Strietwald Gültig 09.11.26 – 12.12.26 Bus Linie 2 0.25 MB PDF Aschaffenburg ROB - Strietwald Gültig 09.11.26 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/Linie_02_ab_2026_11_09_Umleitung_e48a8168f5.pdf"
       },
       {
@@ -28,6 +28,12 @@
         "title": "Linie 2 0.20 MB AST Aschaffenburg ROB - Strietwald Nordfriedhof Stand 11.05.26 Bedarfsverkehr Linie 2 0.20 MB PDF AST Aschaffenburg ROB - Strietwald Nordfriedhof Stand 11.05.26",
         "valid_from": "2026-05-11",
         "url": "https://www.vab-info.de/downloads/AST_Linie_02_ab_2026_05_11_bd76ebcef2.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 2 0.26 MB Aschaffenburg ROB - Strietwald Stand 13.12.26 Bus Linie 2 0.26 MB PDF Aschaffenburg ROB - Strietwald Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/Linie_02_ab_2026_12_13_7966988d28.pdf"
       }
     ],
     "3": [
@@ -85,17 +91,35 @@
     "8": [
       {
         "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 8 0.22 MB Aschaffenburg ROB - Damm Gültig ab 09.11.26 Bus Linie 8 0.22 MB PDF Aschaffenburg ROB - Damm Gültig ab 09.11.26",
-        "valid_from": "2026-11-09",
+        "title": "Umleitungsfahrplan Linie 8 0.22 MB Aschaffenburg ROB - Damm Gültig 09.11.26 – 11.12.26 Bus Linie 8 0.22 MB PDF Aschaffenburg ROB - Damm Gültig 09.11.26 – 11.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/Linie_08_ab_2026_11_09_Umleitung_06f67fb8dc.pdf"
+      },
+      {
+        "type": "Umleitungsfahrplan",
+        "title": "Umleitungsfahrplan Linie 8 0.23 MB Aschaffenburg ROB - Damm Gültig ab 12.12.26 Bus Linie 8 0.23 MB PDF Aschaffenburg ROB - Damm Gültig ab 12.12.26",
+        "valid_from": "2026-12-12",
+        "url": "https://www.vab-info.de/downloads/Linie_08_ab_2026_12_12_Umleitung_6c0c540417.pdf"
       }
     ],
     "9": [
       {
         "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 9 0.25 MB Aschaffenburg ROB - Damm - Glattbach Gültig ab 09.11.26 Bus Linie 9 0.25 MB PDF Aschaffenburg ROB - Damm - Glattbach Gültig ab 09.11.26",
-        "valid_from": "2026-11-09",
+        "title": "Umleitungsfahrplan Linie 9 0.20 MB Aschaffenburg ROB - Damm - Glattbach Gültig 12.12.26 – 12.12.26 Bus Linie 9 0.20 MB PDF Aschaffenburg ROB - Damm - Glattbach Gültig 12.12.26 – 12.12.26",
+        "valid_from": "",
+        "url": "https://www.vab-info.de/downloads/Linie_09_ab_2026_12_12_Umleitung_ac06329cd7.pdf"
+      },
+      {
+        "type": "Umleitungsfahrplan",
+        "title": "Umleitungsfahrplan Linie 9 0.25 MB Aschaffenburg ROB - Damm - Glattbach Gültig 09.11.26 – 11.12.26 Bus Linie 9 0.25 MB PDF Aschaffenburg ROB - Damm - Glattbach Gültig 09.11.26 – 11.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/Linie_09_ab_2026_11_09_Umleitung_b2b77d8763.pdf"
+      },
+      {
+        "type": "Umleitungsfahrplan",
+        "title": "Umleitungsfahrplan Linie 9 0.25 MB Aschaffenburg ROB - Damm - Glattbach Gültig ab 13.12.26 Bus Linie 9 0.25 MB PDF Aschaffenburg ROB - Damm - Glattbach Gültig ab 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/Linie_09_ab_2026_12_13_Umleitung_14cf6038dc.pdf"
       }
     ],
     "10": [
@@ -109,9 +133,15 @@
     "11": [
       {
         "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 11 0.27 MB Aschaffenburg ROB - Strietwald Industrie Handwerkskammer Gültig ab 09.11.26 Bus Linie 11 0.27 MB PDF Aschaffenburg ROB - Strietwald Industrie Handwerkskammer Gültig ab 09.11.26",
-        "valid_from": "2026-11-09",
+        "title": "Umleitungsfahrplan Linie 11 0.27 MB Aschaffenburg ROB - Strietwald Industrie Handwerkskammer Gültig 09.11.26 – 12.12.26 Bus Linie 11 0.27 MB PDF Aschaffenburg ROB - Strietwald Industrie Handwerkskammer Gültig 09.11.26 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/Linie_11_ab_2026_11_09_Umleitung_8498397512.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 11 0.25 MB Aschaffenburg ROB - Strietwald Industrie Handwerkskammer Stand 13.12.26 Bus Linie 11 0.25 MB PDF Aschaffenburg ROB - Strietwald Industrie Handwerkskammer Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/Linie_11_ab_2026_12_13_8302a9a2fa.pdf"
       }
     ],
     "12": [
@@ -361,9 +391,15 @@
     "43": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 43 0.51 MB Aschaffenburg - Goldbach - Hösbach/Haibach - Hösbach Bhf Stand 27.06.26 Bus Linie 43 0.51 MB PDF Aschaffenburg - Goldbach - Hösbach/Haibach - Hösbach Bhf Stand 27.06.26",
-        "valid_from": "2026-06-27",
+        "title": "Linie 43 0.51 MB Aschaffenburg - Goldbach - Hösbach/Haibach - Hösbach Bhf Gültig 27.06.26 – 12.12.26 Bus Linie 43 0.51 MB PDF Aschaffenburg - Goldbach - Hösbach/Haibach - Hösbach Bhf Gültig 27.06.26 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/43_270626_59b828272b.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 43 0.49 MB Aschaffenburg - Goldbach - Hösbach/Haibach - Hösbach Bhf Stand 13.12.26 Bus Linie 43 0.49 MB PDF Aschaffenburg - Goldbach - Hösbach/Haibach - Hösbach Bhf Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/43_13_12_2026_2e56e5b05c.pdf"
       }
     ],
     "44": [
@@ -397,9 +433,15 @@
     "47": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 47 0.03 MB Wochenendverkehr Hochspessart Stand 14.12.25 Bus Linie 47 0.03 MB PDF Wochenendverkehr Hochspessart Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 47 0.03 MB Wochenendverkehr Hochspessart Gültig 14.12.25 – 12.12.26 Bus Linie 47 0.03 MB PDF Wochenendverkehr Hochspessart Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/47_141225_1ff7b5dd86.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 47 0.42 MB Wochenendverkehr Hochspessart Stand 13.12.26 Bus Linie 47 0.42 MB PDF Wochenendverkehr Hochspessart Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/47_13_12_2026_854a66003b.pdf"
       }
     ],
     "50": [
@@ -419,9 +461,15 @@
     "52": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 52 0.02 MB Schulverband Großostheim Stand 14.12.25 Bus Linie 52 0.02 MB PDF Schulverband Großostheim Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 52 0.02 MB Großostheim-Stockstadt Gültig 14.12.25 – 12.12.26 Bus Linie 52 0.02 MB PDF Großostheim-Stockstadt Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/52_141225_98c1ba2729.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 52 0.14 MB Großostheim-Stockstadt Stand 13.12.26 Bus Linie 52 0.14 MB PDF Großostheim-Stockstadt Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/52_13_12_2026_91d8c09f70.pdf"
       }
     ],
     "53": [
@@ -455,33 +503,57 @@
     "55": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 55 0.15 MB Aschaffenburg - Mömlingen - Obb-Elsenfeld Stand 14.12.25 Bus Linie 55 0.15 MB PDF Aschaffenburg - Mömlingen - Obb-Elsenfeld Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 55 0.15 MB Aschaffenburg - Mömlingen - Obb-Elsenfeld Gültig 14.12.25 – 12.12.26 Bus Linie 55 0.15 MB PDF Aschaffenburg - Mömlingen - Obb-Elsenfeld Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/55_141225_8f61ed60ed.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 55 0.63 MB Aschaffenburg - Mömlingen - Obb-Elsenfeld Stand 13.12.26 Bus Linie 55 0.63 MB PDF Aschaffenburg - Mömlingen - Obb-Elsenfeld Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/55_13_12_2026_e1eeba6f51.pdf"
       }
     ],
     "56": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 56 0.03 MB Sulzbach - Niedernberg - Großostheim Stand 14.12.25 Bus Linie 56 0.03 MB PDF Sulzbach - Niedernberg - Großostheim Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 56 0.03 MB Großostheim-Niedernberg-Sulzbach Gültig 14.12.25 – 12.12.26 Bus Linie 56 0.03 MB PDF Großostheim-Niedernberg-Sulzbach Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/56_beide_2026_0219d1fa89.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 56 0.22 MB Großostheim-Niedernberg-Sulzbach Stand 13.12.26 Bus Linie 56 0.22 MB PDF Großostheim-Niedernberg-Sulzbach Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/56_13_12_2026_5c4dc00ff5.pdf"
       }
     ],
     "60": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 60 0.05 MB Aschaffenburg - Niedernberg - Großwallstadt - Obernburg-Elsenfeld Stand 14.12.25 Bus Linie 60 0.05 MB PDF Aschaffenburg - Niedernberg - Großwallstadt - Obernburg-Elsenfeld Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 60 0.05 MB Aschaffenburg - Niedernberg - Großwallstadt - Obernburg-Elsenfeld Gültig 14.12.25 – 12.12.26 Bus Linie 60 0.05 MB PDF Aschaffenburg - Niedernberg - Großwallstadt - Obernburg-Elsenfeld Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/60_beide_2026_963209aea8.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 60 0.95 MB Aschaffenburg - Niedernberg - Großwallstadt - Obernburg-Elsenfeld Stand 13.12.26 Bus Linie 60 0.95 MB PDF Aschaffenburg - Niedernberg - Großwallstadt - Obernburg-Elsenfeld Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/60_13_12_2026_47969ac7ac.pdf"
       }
     ],
     "61": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 61 0.04 MB Aschaffenburg - Kleinwallstadt - Obb-Elsenfeld - Mönchberg Stand 14.12.25 Bus Linie 61 0.04 MB PDF Aschaffenburg - Kleinwallstadt - Obb-Elsenfeld - Mönchberg Stand 14.12.25",
-        "valid_from": "2025-12-14",
+        "title": "Linie 61 0.04 MB Aschaffenburg - Sulzbach - Kleinwallstadt - Obernburg-Elsenfeld - Mönchberg Gültig 14.12.25 – 12.12.26 Bus Linie 61 0.04 MB PDF Aschaffenburg - Sulzbach - Kleinwallstadt - Obernburg-Elsenfeld - Mönchberg Gültig 14.12.25 – 12.12.26",
+        "valid_from": "",
         "url": "https://www.vab-info.de/downloads/61_141225_ba858b365e.pdf"
+      },
+      {
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 61 0.67 MB Aschaffenburg - Sulzbach - Kleinwallstadt - Obernburg-Elsenfeld - Mönchberg Stand 13.12.26 Bus Linie 61 0.67 MB PDF Aschaffenburg - Sulzbach - Kleinwallstadt - Obernburg-Elsenfeld - Mönchberg Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/61_13_12_2026_a302f0cd55.pdf"
       }
     ],
     "62": [
