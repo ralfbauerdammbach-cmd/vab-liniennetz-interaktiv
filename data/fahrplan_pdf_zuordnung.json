@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:11:46+00:00",
+  "generated_at": "2026-12-12T16:54:44+00:00",
   "source": "https://www.vab-info.de/downloads",
   "lines": {
     "1": [
@@ -97,12 +97,6 @@
     "8": [
       {
         "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 8 0.22 MB Aschaffenburg ROB - Damm Gültig 09.11.26 – 11.12.26 Bus Linie 8 0.22 MB PDF Aschaffenburg ROB - Damm Gültig 09.11.26 – 11.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/Linie_08_ab_2026_11_09_Umleitung_06f67fb8dc.pdf"
-      },
-      {
-        "type": "Umleitungsfahrplan",
         "title": "Umleitungsfahrplan Linie 8 0.23 MB Aschaffenburg ROB - Damm Gültig ab 12.12.26 Bus Linie 8 0.23 MB PDF Aschaffenburg ROB - Damm Gültig ab 12.12.26",
         "valid_from": "2026-12-12",
         "url": "https://www.vab-info.de/downloads/Linie_08_ab_2026_12_12_Umleitung_6c0c540417.pdf"
@@ -114,12 +108,6 @@
         "title": "Umleitungsfahrplan Linie 9 0.20 MB Aschaffenburg ROB - Damm - Glattbach Gültig 12.12.26 – 12.12.26 Bus Linie 9 0.20 MB PDF Aschaffenburg ROB - Damm - Glattbach Gültig 12.12.26 – 12.12.26",
         "valid_from": "",
         "url": "https://www.vab-info.de/downloads/Linie_09_ab_2026_12_12_Umleitung_ac06329cd7.pdf"
-      },
-      {
-        "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 9 0.25 MB Aschaffenburg ROB - Damm - Glattbach Gültig 09.11.26 – 11.12.26 Bus Linie 9 0.25 MB PDF Aschaffenburg ROB - Damm - Glattbach Gültig 09.11.26 – 11.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/Linie_09_ab_2026_11_09_Umleitung_b2b77d8763.pdf"
       },
       {
         "type": "Umleitungsfahrplan",
