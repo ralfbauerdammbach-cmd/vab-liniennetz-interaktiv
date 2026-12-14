@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:59:38+00:00",
+  "generated_at": "2026-12-14T17:26:32+00:00",
   "source": "https://www.vab-info.de/downloads",
   "lines": {
     "1": [
@@ -69,12 +69,6 @@
       }
     ],
     "7": [
-      {
-        "type": "Regulärer Fahrplan",
-        "title": "Linie 7 0.09 MB Aschaffenburg ROB - Österreicher Kolonie - Goldbach - Unterafferbach Gültig 29.06.26 – 12.12.26 Bus Linie 7 0.09 MB PDF Aschaffenburg ROB - Österreicher Kolonie - Goldbach - Unterafferbach Gültig 29.06.26 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/7_beide_2026_ab_260629_40d2107b32.pdf"
-      },
       {
         "type": "AST-Fahrplan",
         "title": "Linie 7 0.19 MB AST Aschaffenburg ROB - Goldbach Autobahnbrücke Stand 11.05.26 Bedarfsverkehr Linie 7 0.19 MB PDF AST Aschaffenburg ROB - Goldbach Autobahnbrücke Stand 11.05.26",
@@ -160,12 +154,6 @@
     ],
     "20": [
       {
-        "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 20 0.05 MB Aschaffenburg - Goldbach - Hösbach - Feldkahl -Sommerkahl - Schöllkrippen Gültig 24.11.26 – 12.12.26 Bus Linie 20 0.05 MB PDF Aschaffenburg - Goldbach - Hösbach - Feldkahl -Sommerkahl - Schöllkrippen Gültig 24.11.26 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/20_beide_Bau_Ludwigstrasse_e330773765.pdf"
-      },
-      {
         "type": "Regulärer Fahrplan",
         "title": "Linie 20 0.05 MB Aschaffenburg - Goldbach - Hösbach - Feldkahl -Sommerkahl - Schöllkrippen Stand 13.12.26 Bus Linie 20 0.05 MB PDF Aschaffenburg - Goldbach - Hösbach - Feldkahl -Sommerkahl - Schöllkrippen Stand 13.12.26",
         "valid_from": "2026-12-13",
@@ -173,12 +161,6 @@
       }
     ],
     "20RMV": [
-      {
-        "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 20 0.05 MB Aschaffenburg - Goldbach - Hösbach - Feldkahl -Sommerkahl - Schöllkrippen Gültig 24.11.26 – 12.12.26 Bus Linie 20 0.05 MB PDF Aschaffenburg - Goldbach - Hösbach - Feldkahl -Sommerkahl - Schöllkrippen Gültig 24.11.26 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/20_beide_Bau_Ludwigstrasse_e330773765.pdf"
-      },
       {
         "type": "Regulärer Fahrplan",
         "title": "Linie 20 0.05 MB Aschaffenburg - Goldbach - Hösbach - Feldkahl -Sommerkahl - Schöllkrippen Stand 13.12.26 Bus Linie 20 0.05 MB PDF Aschaffenburg - Goldbach - Hösbach - Feldkahl -Sommerkahl - Schöllkrippen Stand 13.12.26",
@@ -189,24 +171,12 @@
     "21": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 21 0.03 MB Aschaffenburg ROB - Hösbach Sand - Wenighösbach - Unterafferbach Gültig 29.06.26 – 12.12.26 Bus Linie 21 0.03 MB PDF Aschaffenburg ROB - Hösbach Sand - Wenighösbach - Unterafferbach Gültig 29.06.26 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/21_beide_2026_ab_260629_5866f8c788.pdf"
-      },
-      {
-        "type": "Regulärer Fahrplan",
         "title": "Linie 21 0.08 MB Aschaffenburg ROB - Hösbach Sand - Wenighösbach - Unterafferbach Stand 13.12.26 Bus Linie 21 0.08 MB PDF Aschaffenburg ROB - Hösbach Sand - Wenighösbach - Unterafferbach Stand 13.12.26",
         "valid_from": "2026-12-13",
         "url": "https://www.vab-info.de/downloads/21_beide_2027_4f4e45c03f.pdf"
       }
     ],
     "23": [
-      {
-        "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 23 0.04 MB Brücken-Mömbris-Feldkahl-Hösbach-Aschaffenburg Gültig 24.11.26 – 12.12.26 Bus Linie 23 0.04 MB PDF Brücken-Mömbris-Feldkahl-Hösbach-Aschaffenburg Gültig 24.11.26 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/23_beide_2026_Bau_Ludwigstrasse_e6a44db034.pdf"
-      },
       {
         "type": "Regulärer Fahrplan",
         "title": "Linie 23 0.04 MB Brücken-Mömbris-Feldkahl-Hösbach-Aschaffenburg Stand 13.12.26 Bus Linie 23 0.04 MB PDF Brücken-Mömbris-Feldkahl-Hösbach-Aschaffenburg Stand 13.12.26",
@@ -215,12 +185,6 @@
       }
     ],
     "24": [
-      {
-        "type": "Regulärer Fahrplan",
-        "title": "Linie 24 0.04 MB Aschaffenburg - Steinbach - Oberafferbach - Breunsberg - Daxberg Gültig 24.11.26 – 12.12.26 Bus Linie 24 0.04 MB PDF Aschaffenburg - Steinbach - Oberafferbach - Breunsberg - Daxberg Gültig 24.11.26 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/24_beide_24_11_2026_Daxberg_offen_d1c54840b6.pdf"
-      },
       {
         "type": "Regulärer Fahrplan",
         "title": "Linie 24 0.10 MB Aschaffenburg - Steinbach - Oberafferbach - Breunsberg - Daxberg Stand 13.12.26 Bus Linie 24 0.10 MB PDF Aschaffenburg - Steinbach - Oberafferbach - Breunsberg - Daxberg Stand 13.12.26",
@@ -239,24 +203,12 @@
     "26": [
       {
         "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 26 0.04 MB Hemsbach - Mömbris - Rappach/Klinger - Hohl - Gunzenbach - Oberafferbach Gültig 24.11.26 – 12.12.26 Bus Linie 26 0.04 MB PDF Hemsbach - Mömbris - Rappach/Klinger - Hohl - Gunzenbach - Oberafferbach Gültig 24.11.26 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/26_beide_24_11_2026_Bau_Niedersteinbach_ab_261124_7be351f36d.pdf"
-      },
-      {
-        "type": "Umleitungsfahrplan",
         "title": "Umleitungsfahrplan Linie 26 0.20 MB Hemsbach - Mömbris - Rappach/Klinger - Hohl - Gunzenbach - Oberafferbach Gültig 13.12.26 – 18.12.26 Bus Linie 26 0.20 MB PDF Hemsbach - Mömbris - Rappach/Klinger - Hohl - Gunzenbach - Oberafferbach Gültig 13.12.26 – 18.12.26",
         "valid_from": "",
         "url": "https://www.vab-info.de/downloads/26_beide_2027_Bau_Niedersteinbach_1fe25d374e.pdf"
       }
     ],
     "27": [
-      {
-        "type": "Regulärer Fahrplan",
-        "title": "Linie 27 0.04 MB Schöllkrippen-Edelbach-Wiesen Gültig 14.12.25 – 12.12.26 Bus Linie 27 0.04 MB PDF Schöllkrippen-Edelbach-Wiesen Gültig 14.12.25 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/27_beide_2026_e0f008917a.pdf"
-      },
       {
         "type": "Regulärer Fahrplan",
         "title": "Linie 27 0.31 MB Schöllkrippen-Edelbach-Wiesen Stand 13.12.26 Bus Linie 27 0.31 MB PDF Schöllkrippen-Edelbach-Wiesen Stand 13.12.26",
@@ -267,24 +219,12 @@
     "28": [
       {
         "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 28 0.04 MB Heigenbrücken - Heinrichsthal/Jakobsthal - Wiesen - Schöllkrippen Gültig 16.10.26 – 12.12.26 Bus Linie 28 0.04 MB PDF Heigenbrücken - Heinrichsthal/Jakobsthal - Wiesen - Schöllkrippen Gültig 16.10.26 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/28_beide_2026_Bau_AB_19_ab_261016_f3af3d42c6.pdf"
-      },
-      {
-        "type": "Umleitungsfahrplan",
         "title": "Umleitungsfahrplan Linie 28 0.22 MB Heigenbrücken - Heinrichsthal/Jakobsthal - Wiesen - Schöllkrippen Gültig ab 13.12.26 Bus Linie 28 0.22 MB PDF Heigenbrücken - Heinrichsthal/Jakobsthal - Wiesen - Schöllkrippen Gültig ab 13.12.26",
         "valid_from": "2026-12-13",
         "url": "https://www.vab-info.de/downloads/28_beide_2027_Bau_AB_19_99c1220688.pdf"
       }
     ],
     "29": [
-      {
-        "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 29 0.03 MB Linie 29 Krombach-Schöllkrippen Gültig 05.10.26 – 12.12.26 Bus Linie 29 0.03 MB PDF Linie 29 Krombach-Schöllkrippen Gültig 05.10.26 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/29_beide_2026_Bau_Niedersteinbach_0c3bc4de72.pdf"
-      },
       {
         "type": "Umleitungsfahrplan",
         "title": "Umleitungsfahrplan Linie 29 0.07 MB Linie 29 Krombach-Schöllkrippen Gültig 13.12.26 – 18.12.26 Bus Linie 29 0.07 MB PDF Linie 29 Krombach-Schöllkrippen Gültig 13.12.26 – 18.12.26",
@@ -295,24 +235,12 @@
     "29 S": [
       {
         "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 29S 0.04 MB Schöllkrippen - Geiselbach - Krombach - Blankenbach Gültig 05.10.26 – 12.12.26 Bus Linie 29S 0.04 MB PDF Schöllkrippen - Geiselbach - Krombach - Blankenbach Gültig 05.10.26 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/29_S_beide_2026_Bau_Niedersteinbach_d86779dc68.pdf"
-      },
-      {
-        "type": "Umleitungsfahrplan",
         "title": "Umleitungsfahrplan Linie 29S 0.11 MB Schöllkrippen - Geiselbach - Krombach - Blankenbach Gültig 13.12.26 – 18.12.26 Bus Linie 29S 0.11 MB PDF Schöllkrippen - Geiselbach - Krombach - Blankenbach Gültig 13.12.26 – 18.12.26",
         "valid_from": "",
         "url": "https://www.vab-info.de/downloads/29_S_beide_2027_Bau_Niedersteinbach_0c680788e4.pdf"
       }
     ],
     "29S": [
-      {
-        "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 29S 0.04 MB Schöllkrippen - Geiselbach - Krombach - Blankenbach Gültig 05.10.26 – 12.12.26 Bus Linie 29S 0.04 MB PDF Schöllkrippen - Geiselbach - Krombach - Blankenbach Gültig 05.10.26 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/29_S_beide_2026_Bau_Niedersteinbach_d86779dc68.pdf"
-      },
       {
         "type": "Umleitungsfahrplan",
         "title": "Umleitungsfahrplan Linie 29S 0.11 MB Schöllkrippen - Geiselbach - Krombach - Blankenbach Gültig 13.12.26 – 18.12.26 Bus Linie 29S 0.11 MB PDF Schöllkrippen - Geiselbach - Krombach - Blankenbach Gültig 13.12.26 – 18.12.26",
@@ -323,24 +251,12 @@
     "30": [
       {
         "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 30 0.04 MB Schöllkrippen - Westerngrund - Gelnhausen - Bernbach - Somborn Gültig 05.10.26 – 12.12.26 Bus Linie 30 0.04 MB PDF Schöllkrippen - Westerngrund - Gelnhausen - Bernbach - Somborn Gültig 05.10.26 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/30_beide_2026_Bau_Niedersteinbach_42050557da.pdf"
-      },
-      {
-        "type": "Umleitungsfahrplan",
         "title": "Umleitungsfahrplan Linie 30 0.14 MB Schöllkrippen - Westerngrund - Gelnhausen - Bernbach - Somborn Gültig 13.12.26 – 18.12.26 Bus Linie 30 0.14 MB PDF Schöllkrippen - Westerngrund - Gelnhausen - Bernbach - Somborn Gültig 13.12.26 – 18.12.26",
         "valid_from": "",
         "url": "https://www.vab-info.de/downloads/30_beide_2027_Bau_Niedersteinbach_d1410448c8.pdf"
       }
     ],
     "31": [
-      {
-        "type": "Regulärer Fahrplan",
-        "title": "Linie 31 0.06 MB Somborn-Michelbach-Alzenau-Dettingen-Aschaffenburg Gültig 14.12.25 – 12.12.26 Bus Linie 31 0.06 MB PDF Somborn-Michelbach-Alzenau-Dettingen-Aschaffenburg Gültig 14.12.25 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/31_beide_2026_f456fb9734.pdf"
-      },
       {
         "type": "Regulärer Fahrplan",
         "title": "Linie 31 0.93 MB Somborn-Michelbach-Alzenau-Dettingen-Aschaffenburg Stand 13.12.26 Bus Linie 31 0.93 MB PDF Somborn-Michelbach-Alzenau-Dettingen-Aschaffenburg Stand 13.12.26",
@@ -351,24 +267,12 @@
     "32": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 32 0.05 MB Kahl-Karlstein-Alzenau Gültig 14.12.25 – 12.12.26 Bus Linie 32 0.05 MB PDF Kahl-Karlstein-Alzenau Gültig 14.12.25 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/32_beide_2026_cd8a290d80.pdf"
-      },
-      {
-        "type": "Regulärer Fahrplan",
         "title": "Linie 32 0.05 MB Kahl-Karlstein-Alzenau Stand 13.12.26 Bus Linie 32 0.05 MB PDF Kahl-Karlstein-Alzenau Stand 13.12.26",
         "valid_from": "2026-12-13",
         "url": "https://www.vab-info.de/downloads/32_beide_2027_0433b58a9f.pdf"
       }
     ],
     "33": [
-      {
-        "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 33 0.03 MB Kahlgrundexpress Schöllkrippen-Aschaffenburg Gültig 24.11.26 – 12.12.26 Bus Linie 33 0.03 MB PDF Kahlgrundexpress Schöllkrippen-Aschaffenburg Gültig 24.11.26 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/33_beide_Bau_Ludwigstrasse_261b9cf655.pdf"
-      },
       {
         "type": "Regulärer Fahrplan",
         "title": "Linie 33 0.27 MB Kahlgrundexpress Schöllkrippen-Aschaffenburg Stand 13.12.26 Bus Linie 33 0.27 MB PDF Kahlgrundexpress Schöllkrippen-Aschaffenburg Stand 13.12.26",
@@ -451,12 +355,6 @@
     "53": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 53 0.75 MB Aschaffenburg - Großostheim - Ringheim - Schaafheim - Babenhausen Gültig 14.12.25 – 12.12.26 Bus Linie 53 0.75 MB PDF Aschaffenburg - Großostheim - Ringheim - Schaafheim - Babenhausen Gültig 14.12.25 – 12.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/53_141225_3c2b0da89f.pdf"
-      },
-      {
-        "type": "Regulärer Fahrplan",
         "title": "Linie 53 0.79 MB Aschaffenburg - Großostheim - Ringheim - Schaafheim - Babenhausen Stand 13.12.26 Bus Linie 53 0.79 MB PDF Aschaffenburg - Großostheim - Ringheim - Schaafheim - Babenhausen Stand 13.12.26",
         "valid_from": "2026-12-13",
         "url": "https://www.vab-info.de/downloads/53_13_12_2026_5f4f82faed.pdf"
@@ -513,9 +411,9 @@
     "62A": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 62A 0.02 MB Roßbach-Volkersbrunn-Heimbuchenthal Stand 14.12.25 Bus Linie 62A 0.02 MB PDF Roßbach-Volkersbrunn-Heimbuchenthal Stand 14.12.25",
-        "valid_from": "2025-12-14",
-        "url": "https://www.vab-info.de/downloads/62_A_141225_1b2f9cac52.pdf"
+        "title": "Linie 62A 0.11 MB Roßbach-Volkersbrunn-Heimbuchenthal Stand 13.12.26 Bus Linie 62A 0.11 MB PDF Roßbach-Volkersbrunn-Heimbuchenthal Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/62_A_13_12_2026_f508ab90f7.pdf"
       }
     ],
     "63": [
@@ -536,8 +434,8 @@
     ],
     "65": [
       {
-        "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 65 0.21 MB Streit-Mechenhard-Erlenbach Gültig ab 13.12.26 Bus Linie 65 0.21 MB PDF Streit-Mechenhard-Erlenbach Gültig ab 13.12.26",
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 65 0.21 MB Streit-Mechenhard-Erlenbach Stand 13.12.26 Bus Linie 65 0.21 MB PDF Streit-Mechenhard-Erlenbach Stand 13.12.26",
         "valid_from": "2026-12-13",
         "url": "https://www.vab-info.de/downloads/Linie_65_22be395a34.pdf"
       }
@@ -704,8 +602,8 @@
     ],
     "95": [
       {
-        "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 95 0.13 MB Amorbach-Kirchzell-Watterbach-Breitenbuch-Ottorfszell Gültig ab 13.12.26 Bus Linie 95 0.13 MB PDF Amorbach-Kirchzell-Watterbach-Breitenbuch-Ottorfszell Gültig ab 13.12.26",
+        "type": "Regulärer Fahrplan",
+        "title": "Linie 95 0.13 MB Amorbach-Kirchzell-Watterbach-Breitenbuch-Ottorfszell Stand 13.12.26 Bus Linie 95 0.13 MB PDF Amorbach-Kirchzell-Watterbach-Breitenbuch-Ottorfszell Stand 13.12.26",
         "valid_from": "2026-12-13",
         "url": "https://www.vab-info.de/downloads/95_13_12_2026_aa03335fd5.pdf"
       }
@@ -759,101 +657,83 @@
     "640": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 640 0.12 MB Rüsselsheim - Frankfurt - Frankfurt Ost - Hanau - Aschaffenburg - Laufach Stand 21.11.25 Bahn Linie 640 0.12 MB PDF Rüsselsheim - Frankfurt - Frankfurt Ost - Hanau - Aschaffenburg - Laufach Stand 21.11.25",
-        "valid_from": "2025-11-21",
-        "url": "https://www.vab-info.de/downloads/KB_640_H_Taeglich_F_Bayern_G21112025_3484d19cb0.pdf"
+        "title": "Linie 640 0.21 MB Rüsselsheim - Frankfurt - Frankfurt Ost - Hanau - Aschaffenburg - Laufach Stand 13.12.26 Bahn Linie 640 0.21 MB PDF Rüsselsheim - Frankfurt - Frankfurt Ost - Hanau - Aschaffenburg - Laufach Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/640_H_Taeglich_F_Bayern_G21112026_39c635ecd1.pdf"
       },
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 640 0.13 MB Laufach - Aschaffenburg - Hanau - Frankfurt Ost - Frankfurt - Rüsselsheim Stand 21.11.25 Bahn Linie 640 0.13 MB PDF Laufach - Aschaffenburg - Hanau - Frankfurt Ost - Frankfurt - Rüsselsheim Stand 21.11.25",
-        "valid_from": "2025-11-21",
-        "url": "https://www.vab-info.de/downloads/KB_640_R_Taeglich_F_Bayern_G21112025_e0681d979a.pdf"
+        "title": "Linie 640 0.22 MB Laufach - Aschaffenburg - Hanau - Frankfurt Ost - Frankfurt - Rüsselsheim Stand 13.12.26 Bahn Linie 640 0.22 MB PDF Laufach - Aschaffenburg - Hanau - Frankfurt Ost - Frankfurt - Rüsselsheim Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/640_R_Taeglich_F_Bayern_G21112026_94ebce45a8.pdf"
       }
     ],
     "642": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 642 0.08 MB Hanau - Kahl (Main) - Schöllkrippen Stand 21.11.25 Bahn Linie 642 0.08 MB PDF Hanau - Kahl (Main) - Schöllkrippen Stand 21.11.25",
-        "valid_from": "2025-11-21",
-        "url": "https://www.vab-info.de/downloads/KB_642_R_Taeglich_G21112025_acad851a3e.pdf"
-      },
-      {
-        "type": "Regulärer Fahrplan",
-        "title": "Linie 642 0.08 MB Schöllkrippen - Kahl (Main) - Hanau Stand 21.11.25 Bahn Linie 642 0.08 MB PDF Schöllkrippen - Kahl (Main) - Hanau Stand 21.11.25",
-        "valid_from": "2025-11-21",
-        "url": "https://www.vab-info.de/downloads/KB_642_H_Taeglich_G21112025_4b31356d08.pdf"
+        "title": "Linie 642 2.06 MB Schöllkrippen - Kahl (Main) - Hanau Stand 13.12.26 Bahn Linie 642 2.06 MB PDF Schöllkrippen - Kahl (Main) - Hanau Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/642_2027_Kahlgrundbahn_web_faa77c6b2d.pdf"
       }
     ],
     "651": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 651 0.10 MB Aschaffenburg - Darmstadt - Mainz - Wiesbaden Stand 14.12.25 Bahn Linie 651 0.10 MB PDF Aschaffenburg - Darmstadt - Mainz - Wiesbaden Stand 14.12.25",
-        "valid_from": "2025-12-14",
-        "url": "https://www.vab-info.de/downloads/KB_651_R_Taeglich_G21112025_2952878fc0.pdf"
+        "title": "Linie 651 0.10 MB Aschaffenburg - Darmstadt - Mainz - Wiesbaden Stand 13.12.26 Bahn Linie 651 0.10 MB PDF Aschaffenburg - Darmstadt - Mainz - Wiesbaden Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/651_R_Taeglich_G21112026_bb816e7f89.pdf"
       },
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 651 0.10 MB Wiesbaden-Mainz-Darmstadt-Aschaffenburg Stand 14.12.25 Bahn Linie 651 0.10 MB PDF Wiesbaden-Mainz-Darmstadt-Aschaffenburg Stand 14.12.25",
-        "valid_from": "2025-12-14",
-        "url": "https://www.vab-info.de/downloads/KB_651_H_Taeglich_G21112025_f33aa5e653.pdf"
+        "title": "Linie 651 0.12 MB Wiesbaden-Mainz-Darmstadt-Aschaffenburg Stand 13.12.26 Bahn Linie 651 0.12 MB PDF Wiesbaden-Mainz-Darmstadt-Aschaffenburg Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/651_H_Taeglich_G21112026_24e0f3921f.pdf"
       }
     ],
     "781": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 781 0.09 MB Aschaffenburg - Miltenberg - Wertheim Stand 21.11.25 Bahn Linie 781 0.09 MB PDF Aschaffenburg - Miltenberg - Wertheim Stand 21.11.25",
-        "valid_from": "2025-11-21",
-        "url": "https://www.vab-info.de/downloads/KB_781_H_Taeglich_G21112025_43e967dc05.pdf"
-      },
-      {
-        "type": "Regulärer Fahrplan",
-        "title": "Linie 781 0.09 MB Wertheim - Miltenberg - Aschaffenburg Stand 21.11.25 Bahn Linie 781 0.09 MB PDF Wertheim - Miltenberg - Aschaffenburg Stand 21.11.25",
-        "valid_from": "2025-11-21",
-        "url": "https://www.vab-info.de/downloads/KB_781_R_Taeglich_G21112025_d08163be19.pdf"
+        "title": "Linie 781 0.29 MB Aschaffenburg - Miltenberg - Wertheim Stand 13.12.26 Bahn Linie 781 0.29 MB PDF Aschaffenburg - Miltenberg - Wertheim Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/781_2027_Maintalbahn_web_91bd3c7002.pdf"
       }
     ],
     "784": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 784 0.08 MB Miltenberg - Amorbach - Walldürn - Seckach Stand 21.11.25 Bahn Linie 784 0.08 MB PDF Miltenberg - Amorbach - Walldürn - Seckach Stand 21.11.25",
-        "valid_from": "2025-11-21",
-        "url": "https://www.vab-info.de/downloads/KB_784_H_Taeglich_G21112025_3504f38eec.pdf"
-      },
-      {
-        "type": "Regulärer Fahrplan",
-        "title": "Linie 784 0.08 MB Seckach - Walldürn - Amorbach - Miltenberg Stand 21.11.25 Bahn Linie 784 0.08 MB PDF Seckach - Walldürn - Amorbach - Miltenberg Stand 21.11.25",
-        "valid_from": "2025-11-21",
-        "url": "https://www.vab-info.de/downloads/KB_784_R_Taeglich_G21112025_c6217614c8.pdf"
+        "title": "Linie 784 0.27 MB Miltenberg - Amorbach - Walldürn - Seckach Stand 13.12.26 Bahn Linie 784 0.27 MB PDF Miltenberg - Amorbach - Walldürn - Seckach Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/784_2027_Madonnenlandbahn_web_66db70d7df.pdf"
       }
     ],
     "800": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 800 0.10 MB Aschaffenburg - Gemünden - Würzburg Stand 21.11.25 Bahn Linie 800 0.10 MB PDF Aschaffenburg - Gemünden - Würzburg Stand 21.11.25",
-        "valid_from": "2025-11-21",
-        "url": "https://www.vab-info.de/downloads/KB_800_H_Taeglich_F_Bayern_nur_14122025_12122026_G14102025_605d5eaa6e.pdf"
+        "title": "Linie 800 0.10 MB Aschaffenburg - Gemünden - Würzburg Stand 13.12.26 Bahn Linie 800 0.10 MB PDF Aschaffenburg - Gemünden - Würzburg Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/800_R_Taeglich_F_Bayern_G14102026_23021ce187.pdf"
       },
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 800 0.10 MB Würzburg - Gemünden - Aschaffenburg Stand 21.11.25 Bahn Linie 800 0.10 MB PDF Würzburg - Gemünden - Aschaffenburg Stand 21.11.25",
-        "valid_from": "2025-11-21",
-        "url": "https://www.vab-info.de/downloads/KB_800_R_Taeglich_F_Bayern_nur_14122025_12122026_G14102025_fb37d5f41e.pdf"
+        "title": "Linie 800 0.11 MB Würzburg - Gemünden - Aschaffenburg Stand 13.12.26 Bahn Linie 800 0.11 MB PDF Würzburg - Gemünden - Aschaffenburg Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/800_H_Taeglich_F_Bayern_G14102026_2ff769e2e7.pdf"
       }
     ],
     "972": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 972 0.98 MB Wertheim - Freudenberg (Main) Stand 14.09.26 Bus Linie 972 0.98 MB PDF Wertheim - Freudenberg (Main) Stand 14.09.26",
-        "valid_from": "2026-09-14",
-        "url": "https://www.vab-info.de/downloads/Linie_972_2026_ab_14_09_26_9121e27682.pdf"
+        "title": "Linie 972 0.81 MB Wertheim - Freudenberg (Main) Stand 13.12.26 Bus Linie 972 0.81 MB PDF Wertheim - Freudenberg (Main) Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/972_13_12_2026_77c011e5b0.pdf"
       }
     ],
     "977": [
       {
         "type": "Regulärer Fahrplan",
-        "title": "Linie 977 0.12 MB Würzburg - Wertheim - Miltenberg Stand 14.12.25 Bus Linie 977 0.12 MB PDF Würzburg - Wertheim - Miltenberg Stand 14.12.25",
-        "valid_from": "2025-12-14",
-        "url": "https://www.vab-info.de/downloads/977_141225_e958019cc9.pdf"
+        "title": "Linie 977 1.23 MB Würzburg - Wertheim - Miltenberg Stand 13.12.26 Bus Linie 977 1.23 MB PDF Würzburg - Wertheim - Miltenberg Stand 13.12.26",
+        "valid_from": "2026-12-13",
+        "url": "https://www.vab-info.de/downloads/977_13_12_2026_a8307864b4.pdf"
       }
     ],
     "BG1": [
