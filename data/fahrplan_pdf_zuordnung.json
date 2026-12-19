@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:16:40+00:00",
+  "generated_at": "2026-12-19T07:55:47+00:00",
   "source": "https://www.vab-info.de/downloads",
   "lines": {
     "1": [
@@ -193,12 +193,6 @@
       }
     ],
     "25": [
-      {
-        "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 25 0.05 MB Aschaffenburg - Johannesberg - Mömbris - Geiselbach - Schöllkrippen Gültig 13.12.26 – 18.12.26 Bus Linie 25 0.05 MB PDF Aschaffenburg - Johannesberg - Mömbris - Geiselbach - Schöllkrippen Gültig 13.12.26 – 18.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/25_beide_2027_Bau_Niedersteinbach_da7efcdbbc.pdf"
-      },
       {
         "type": "Regulärer Fahrplan",
         "title": "Linie 25 0.05 MB Aschaffenburg - Johannesberg - Mömbris - Geiselbach - Schöllkrippen Gültig 19.12.26 – 10.01.27 Bus Linie 25 0.05 MB PDF Aschaffenburg - Johannesberg - Mömbris - Geiselbach - Schöllkrippen Gültig 19.12.26 – 10.01.27",
