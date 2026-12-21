@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:11:42+00:00",
+  "generated_at": "2026-12-21T08:56:04+00:00",
   "source": "https://www.vab-info.de/downloads",
   "lines": {
     "1": [
@@ -194,6 +194,12 @@
     ],
     "25": [
       {
+        "type": "Umleitungsfahrplan",
+        "title": "Umleitungsfahrplan Linie 25 0.05 MB Aschaffenburg - Johannesberg - Mömbris - Geiselbach - Schöllkrippen Gültig ab 11.01.27 Bus Linie 25 0.05 MB PDF Aschaffenburg - Johannesberg - Mömbris - Geiselbach - Schöllkrippen Gültig ab 11.01.27",
+        "valid_from": "2027-01-11",
+        "url": "https://www.vab-info.de/downloads/25_beide_2027_Bau_Niedersteinbach_da7efcdbbc.pdf"
+      },
+      {
         "type": "Regulärer Fahrplan",
         "title": "Linie 25 0.05 MB Aschaffenburg - Johannesberg - Mömbris - Geiselbach - Schöllkrippen Gültig 19.12.26 – 10.01.27 Bus Linie 25 0.05 MB PDF Aschaffenburg - Johannesberg - Mömbris - Geiselbach - Schöllkrippen Gültig 19.12.26 – 10.01.27",
         "valid_from": "",
@@ -203,15 +209,15 @@
     "26": [
       {
         "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 26 0.04 MB Hemsbach - Mömbris - Rappach/Klinger - Hohl - Gunzenbach - Oberafferbach Gültig 13.12.26 – 18.12.26 Bus Linie 26 0.04 MB PDF Hemsbach - Mömbris - Rappach/Klinger - Hohl - Gunzenbach - Oberafferbach Gültig 13.12.26 – 18.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/26_beide_2026_Bau_Niedersteinbach_ab_261214_dc57df8cc1.pdf"
-      },
-      {
-        "type": "Umleitungsfahrplan",
         "title": "Umleitungsfahrplan Linie 26 0.04 MB Hemsbach - Mömbris - Rappach/Klinger - Hohl - Gunzenbach - Oberafferbach Gültig 19.12.26 – 10.01.27 Bus Linie 26 0.04 MB PDF Hemsbach - Mömbris - Rappach/Klinger - Hohl - Gunzenbach - Oberafferbach Gültig 19.12.26 – 10.01.27",
         "valid_from": "",
         "url": "https://www.vab-info.de/downloads/26_beide_2027_b5a0471a1b.pdf"
+      },
+      {
+        "type": "Umleitungsfahrplan",
+        "title": "Umleitungsfahrplan Linie 26 0.04 MB Hemsbach - Mömbris - Rappach/Klinger - Hohl - Gunzenbach - Oberafferbach Gültig ab 11.01.27 Bus Linie 26 0.04 MB PDF Hemsbach - Mömbris - Rappach/Klinger - Hohl - Gunzenbach - Oberafferbach Gültig ab 11.01.27",
+        "valid_from": "2027-01-11",
+        "url": "https://www.vab-info.de/downloads/26_beide_2026_Bau_Niedersteinbach_ab_261214_dc57df8cc1.pdf"
       }
     ],
     "27": [
@@ -233,15 +239,15 @@
     "29": [
       {
         "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 29 0.07 MB Linie 29 Krombach-Schöllkrippen Gültig 13.12.26 – 18.12.26 Bus Linie 29 0.07 MB PDF Linie 29 Krombach-Schöllkrippen Gültig 13.12.26 – 18.12.26",
-        "valid_from": "",
-        "url": "https://www.vab-info.de/downloads/29_beide_2027_Bau_Niedersteinbach_5f15e27d27.pdf"
-      },
-      {
-        "type": "Umleitungsfahrplan",
         "title": "Umleitungsfahrplan Linie 29 0.19 MB Linie 29 Krombach-Schöllkrippen Gültig 19.12.26 – 10.01.27 Bus Linie 29 0.19 MB PDF Linie 29 Krombach-Schöllkrippen Gültig 19.12.26 – 10.01.27",
         "valid_from": "",
         "url": "https://www.vab-info.de/downloads/29_beide_2027_274035a5ff.pdf"
+      },
+      {
+        "type": "Umleitungsfahrplan",
+        "title": "Umleitungsfahrplan Linie 29 0.07 MB Linie 29 Krombach-Schöllkrippen Gültig ab 11.01.27 Bus Linie 29 0.07 MB PDF Linie 29 Krombach-Schöllkrippen Gültig ab 11.01.27",
+        "valid_from": "2027-01-11",
+        "url": "https://www.vab-info.de/downloads/29_beide_2027_Bau_Niedersteinbach_5f15e27d27.pdf"
       }
     ],
     "29 S": [
@@ -253,8 +259,8 @@
       },
       {
         "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 29S 0.11 MB Schöllkrippen - Geiselbach - Krombach - Blankenbach Gültig 13.12.26 – 18.12.26 Bus Linie 29S 0.11 MB PDF Schöllkrippen - Geiselbach - Krombach - Blankenbach Gültig 13.12.26 – 18.12.26",
-        "valid_from": "",
+        "title": "Umleitungsfahrplan Linie 29S 0.11 MB Schöllkrippen - Geiselbach - Krombach - Blankenbach Gültig ab 11.01.27 Bus Linie 29S 0.11 MB PDF Schöllkrippen - Geiselbach - Krombach - Blankenbach Gültig ab 11.01.27",
+        "valid_from": "2027-01-11",
         "url": "https://www.vab-info.de/downloads/29_S_beide_2027_Bau_Niedersteinbach_0c680788e4.pdf"
       }
     ],
@@ -267,8 +273,8 @@
       },
       {
         "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 29S 0.11 MB Schöllkrippen - Geiselbach - Krombach - Blankenbach Gültig 13.12.26 – 18.12.26 Bus Linie 29S 0.11 MB PDF Schöllkrippen - Geiselbach - Krombach - Blankenbach Gültig 13.12.26 – 18.12.26",
-        "valid_from": "",
+        "title": "Umleitungsfahrplan Linie 29S 0.11 MB Schöllkrippen - Geiselbach - Krombach - Blankenbach Gültig ab 11.01.27 Bus Linie 29S 0.11 MB PDF Schöllkrippen - Geiselbach - Krombach - Blankenbach Gültig ab 11.01.27",
+        "valid_from": "2027-01-11",
         "url": "https://www.vab-info.de/downloads/29_S_beide_2027_Bau_Niedersteinbach_0c680788e4.pdf"
       }
     ],
@@ -281,8 +287,8 @@
       },
       {
         "type": "Umleitungsfahrplan",
-        "title": "Umleitungsfahrplan Linie 30 0.14 MB Schöllkrippen - Westerngrund - Gelnhausen - Bernbach - Somborn Gültig 13.12.26 – 18.12.26 Bus Linie 30 0.14 MB PDF Schöllkrippen - Westerngrund - Gelnhausen - Bernbach - Somborn Gültig 13.12.26 – 18.12.26",
-        "valid_from": "",
+        "title": "Umleitungsfahrplan Linie 30 0.14 MB Schöllkrippen - Westerngrund - Gelnhausen - Bernbach - Somborn Gültig ab 11.01.27 Bus Linie 30 0.14 MB PDF Schöllkrippen - Westerngrund - Gelnhausen - Bernbach - Somborn Gültig ab 11.01.27",
+        "valid_from": "2027-01-11",
         "url": "https://www.vab-info.de/downloads/30_beide_2027_Bau_Niedersteinbach_d1410448c8.pdf"
       }
     ],
